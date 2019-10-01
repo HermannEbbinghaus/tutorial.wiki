@@ -3,7 +3,8 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [x] What is this tutorial about
 * [x] Installing Elm
 * [x] Skeletal Elm project
-* [ ] A first flash card
+* [x] A first flash card
+* [ ] A custom function
 * [ ] Type annotations
 * [ ] A FlashCard model
 * [ ] Updating the model
