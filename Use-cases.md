@@ -1,1 +1,0 @@
-On this page we gather different use cases for the flash card app.
