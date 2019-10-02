@@ -5,7 +5,8 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [x] Skeletal Elm project
 * [x] A first flash card
 * [x] A custom function
-* [ ] Type annotations
+* [x] Type annotations
+* [ ] On namespaces
 * [ ] A FlashCard model
 * [ ] Updating the model
 * [ ] Elm Architecture
