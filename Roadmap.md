@@ -6,7 +6,7 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [x] A first flash card
 * [x] A custom function
 * [x] Type annotations
-* [ ] On namespaces
+* [x] On namespaces
 * [ ] A FlashCard model
 * [ ] Updating the model
 * [ ] Elm Architecture
