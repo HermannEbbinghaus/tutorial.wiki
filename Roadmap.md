@@ -9,6 +9,7 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [x] On namespaces
 * [x] A custom type
 * [x] Type aliases
+* [ ] Enumeration
 * [ ] A FlashCard model
 * [ ] Updating the model
 * [ ] Elm Architecture
