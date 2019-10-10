@@ -7,9 +7,10 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [x] A custom function
 * [x] Type annotations
 * [x] On namespaces
-* [x] A custom type
+* [x] A record type
 * [x] Type aliases
-* [ ] Enumeration
+* [x] A custom type
+* [ ] A convenient function
 * [ ] A FlashCard model
 * [ ] Updating the model
 * [ ] Elm Architecture
