@@ -10,8 +10,8 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [x] A record type
 * [x] Type aliases
 * [x] A custom type
-* [ ] A convenient function
-* [ ] A FlashCard model
+* [x] A convenient function
+* [ ] Showing the back side
 * [ ] Updating the model
 * [ ] Elm Architecture
 * [ ] Building the frontend
