@@ -11,7 +11,8 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [x] Type aliases
 * [x] A custom type
 * [x] A convenient function
-* [ ] Showing the back side
+* [x] Showing the back side
+* [ ] Flip the card
 * [ ] Updating the model
 * [ ] Elm Architecture
 * [ ] Building the frontend
