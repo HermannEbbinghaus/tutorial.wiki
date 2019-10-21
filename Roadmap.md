@@ -12,8 +12,9 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [x] A custom type
 * [x] A convenient function
 * [x] Showing the back side
-* [ ] Flip the card
+* [x] Flip the card
 * [ ] Updating the model
+* [ ] Signatures
 * [ ] Elm Architecture
 * [ ] Building the frontend
 * [x] Installing Rust
