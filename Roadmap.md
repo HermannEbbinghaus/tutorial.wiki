@@ -13,9 +13,9 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [x] A convenient function
 * [x] Showing the back side
 * [x] Flip the card
+* [ ] Elm Architecture
 * [ ] Updating the model
 * [ ] Signatures
-* [ ] Elm Architecture
 * [ ] Building the frontend
 * [x] Installing Rust
 * [ ] Skeletal Rust project
