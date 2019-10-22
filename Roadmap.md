@@ -14,8 +14,7 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [x] Showing the back side
 * [x] Flip the card
 * [x] Elm Architecture
-* [ ] Updating the model
-* [ ] Signatures
+* [x] Updating the model
 * [ ] Building the frontend
 * [x] Installing Rust
 * [ ] Skeletal Rust project
@@ -26,3 +25,4 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [ ] Running postgres
 * [ ] Using `diesel`
 * [ ] Retrieve a FlashCard from the DB
+* [ ] Signatures
