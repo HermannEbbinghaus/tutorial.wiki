@@ -13,7 +13,7 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [x] A convenient function
 * [x] Showing the back side
 * [x] Flip the card
-* [ ] Elm Architecture
+* [x] Elm Architecture
 * [ ] Updating the model
 * [ ] Signatures
 * [ ] Building the frontend
