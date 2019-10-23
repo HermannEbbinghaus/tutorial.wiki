@@ -15,7 +15,7 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [x] Flip the card
 * [x] Elm Architecture
 * [x] Updating the model
-* [ ] Building the frontend
+* [x] Building the frontend
 * [x] Installing Rust
 * [ ] Skeletal Rust project
 * [ ] Serving the frontend
