@@ -20,9 +20,10 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [x] Skeletal Rust project
 * [x] Simple server
 * [x] Serving the frontend
-* [ ] Testing Elm
+* [x] Testing Elm
 * [ ] Decoding a FlashCard
-* [ ] Sending a FlashCard
+* [ ] Modeling a flash card on the server
+* [ ] Sending a FlashCard as JSON
 * [ ] Installing `docker`
 * [ ] Running postgres
 * [ ] Using `diesel`
