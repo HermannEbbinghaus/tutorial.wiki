@@ -19,7 +19,8 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [x] Installing Rust
 * [x] Skeletal Rust project
 * [x] Simple server
-* [ ] Serving the frontend
+* [x] Serving the frontend
+* [ ] Testing Elm
 * [ ] Decoding a FlashCard
 * [ ] Sending a FlashCard
 * [ ] Installing `docker`
