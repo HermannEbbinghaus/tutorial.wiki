@@ -29,3 +29,4 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [ ] Using `diesel`
 * [ ] Retrieve a FlashCard from the DB
 * [ ] Signatures
+* [ ] Decoding FlashCard front and back
