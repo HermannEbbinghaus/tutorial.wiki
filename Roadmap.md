@@ -21,9 +21,10 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [x] Simple server
 * [x] Serving the frontend
 * [x] Testing Elm
-* [ ] Decoding a FlashCard
+* [x] Decoding a FlashCard
 * [ ] Modeling a flash card on the server
 * [ ] Sending a FlashCard as JSON
+* [ ] Receiving a FlashCard as JSON
 * [ ] Installing `docker`
 * [ ] Running postgres
 * [ ] Using `diesel`
