@@ -17,7 +17,8 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [x] Updating the model
 * [x] Building the frontend
 * [x] Installing Rust
-* [ ] Skeletal Rust project
+* [x] Skeletal Rust project
+* [ ] Simple server
 * [ ] Serving the frontend
 * [ ] Decoding a FlashCard
 * [ ] Sending a FlashCard
