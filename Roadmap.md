@@ -23,7 +23,7 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [x] Testing Elm
 * [x] Decoding a FlashCard
 * [x] Modeling a flash card on the server
-* [ ] Encoding a flash card
+* [x] Encoding a flash card
 * [ ] Sending a FlashCard as JSON
 * [ ] Receiving a FlashCard as JSON
 * [ ] Installing `docker`
