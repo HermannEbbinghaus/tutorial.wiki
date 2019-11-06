@@ -25,7 +25,7 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [x] Modeling a flash card on the server
 * [x] Encoding a flash card
 * [x] Sending a FlashCard as JSON
-* [ ] Moving out of the sandbox
+* [x] Moving out of the sandbox
 * [ ] Receiving a FlashCard as JSON
 * [ ] Installing `docker`
 * [ ] Running postgres
