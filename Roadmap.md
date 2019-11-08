@@ -28,7 +28,7 @@ Below you can find a rough outline of the intended steps in the tutorial. It is 
 * [x] Moving out of the sandbox
 * [x] Preparing to recieve a FlashCard
 * [x] Receiving a FlashCard as JSON
-* [ ] Installing `docker`
+* [x] Installing `docker`
 * [ ] Running postgres
 * [ ] Using `diesel`
 * [ ] Retrieve a FlashCard from the DB
